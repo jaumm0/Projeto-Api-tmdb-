@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+@theme {
+
+  --color-bgNavbar: #0f1219;
+  --color-bgbutton: #1b1f27;
+  --color-bginfoweb: #1b1f27;
+
+
+}
+
+html, body {
+  @apply min-h-screen bg-bgNavbar;
+}
