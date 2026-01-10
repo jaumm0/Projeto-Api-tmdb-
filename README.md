@@ -191,6 +191,3 @@ Desenvolvido por [jaumm0](https://github.com/jaumm0)
 
 Para suporte, abra uma issue no repositório ou entre em contato através do GitHub.
 
----
-
-**Desenvolvido com ❤️ usando React e Vite**
